@@ -1,29 +1,35 @@
 **Note:** This is a WIP document. I had this lying around for weeks as an unfinished note, so I’d better just publish it incomplete so we can continue it together.
 
-#### My primary identity stack
+# Primary Identity Stack
 
 _to sufficiently **express** my identity as a netizen I require.._
 
-- max-access group messaging: Discord
-- local-area network messaging: Telegram
+- global group messaging: Discord
+- local group messaging: Telegram
 - secure & sovereign messaging: Element (Matrix)
 - first-contact messaging: Gmail 
+
+and..
 
 - collective thinking: GDdocs/Notion
 - knowledge exchange: Raindrop.io
 
+and..
+
 - interactive social-sharing feed: Twitter/Reddit
+
+and..
 
 - public, static identity: Linktree/GitHub
 - personal, dynamic identity: Google/GitHub
 
-They’re all (somewhat interchangeable) components of an overarching Community-platform in the making. Not one single app, but rather the entire stack I want as a community-professional as well as a regular participant. Both use-cases can and should be commercialized, for the betterment of The Commons.
+They’re all somewhat-interchangeable components of an overarching Community platform in the making. Not one single app, but rather the entire stack I want as a community-professional as well as a regular participant. Both use-cases can and should be commercialized, for the betterment of The Commons.
 
 Some of these tools are partially open source already, but by the end of 2023 I'd really like *most* of them to be opened up. That'll require some complete migrations on my part, like I recently did with GetPocket (fully proprietary) to Raindrop.io (open source client).
 
 It'll also require a lot of building, because the open version of the tools I need won't come from the proprietary tools dominating the status quo. Thankfully, a lot of people are already working on the open version of the tools needed for the Community OS stack, so cOS will happily default to these applications.
 
-Building on the terminology of [Digital Streams, Campfires and Gardens](https://tomcritchlow.com/2018/10/10/of-gardens-and-wikis/ ):
+Building on the terminology of [Digital Streams, Campfires and Gardens](https://tomcritchlow.com/2018/10/10/of-gardens-and-wikis/) and its forebearer and knowledge-management classic [The Garden and the Stream: A Technopastoral](https://hapgood.us/2015/10/17/the-garden-and-the-stream-a-technopastoral/), we will add in the concept of the Digital Experiencing-Self, which *inhabits* the the places and behaviors the Campfire, Garden and Stream represent, by letting an identity experience itself through those outlets.
 
 ## Conversation around the Bonfire 🏕️ 
 
@@ -48,11 +54,11 @@ Building on the terminology of [Digital Streams, Campfires and Gardens](https://
 |  Twitter/Tumblr  | Tumblr/Mastodon  |  ActivityPub (ChatterNet) |  
 |  Reddit/HN |  Lemmy/ChatterNet |  ChatterNet (ActivityPub) |
 
-Adding to this outer layer, we include the inner core: Identity, I.e. the self.
+## Conversing, Thinking, Flowing self
+
+Adding to this outer layer, we include the inner core: Identity, I.e. the digital-_self_.
 
 ![B546B700-07B8-4248-BBB6-41BC8A8CE100](https://user-images.githubusercontent.com/583842/213841574-311d6f17-68bc-47bd-bcd3-d538bb62fbd2.jpeg)
-
-## Conversing, Thinking, Flowing SELF
 
 | Status quo | Transition | End-state |
 | :---         |     :---:      |          ---: |
@@ -66,7 +72,7 @@ Adding to this outer layer, we include the inner core: Identity, I.e. the self.
 DID (see UCAN or ChatterNet).
 webauthn
 activitypub
-matrix (
+matrix
 
 ### Tauri
 
@@ -89,29 +95,22 @@ Through various milestones of increasing feature complexity, weird-app will evol
 2. an identity aggregator (and validator of external identities.)
 3. an identity provider
 
-## Weird-app stack
+### Weird-app stack
 
 Website generator: SvelteKit
-
 Desktop app: Tauri
+(Optional backend: Axum)
 
 ### Extensions and Integrations 
 
 Centralized Identity: Ory
-
 Distributed identity: chatternet (+keyoxide?)
-
 Messaging: Revolt (+Discord)
-
 Blog: Write.as, Tumblr
-
 Notes: Noosphere/Subconscious, Mintter, (Notion)
-
 Microblog: tumblr, Mastodon, Bluesky, nostr
-
 Articles: Raindrop.io, BookWyrm, (Pocket, YakRead, Matter)
-
-Podcasts: Listennotes (+PocketCasts)
-
+Podcasts: Listennotes+Teacher-pod (PocketCasts)
 External messaging: Email, Matrix, Signal, Telegram… 
+
 (Send message through any platform, with a link to *Connect Forever*. I want to know if I’ve sent a message to a user on any of my connected messaging APIs.)
