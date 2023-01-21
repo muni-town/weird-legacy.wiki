@@ -91,11 +91,42 @@ Weird starts us off somewhere in between business- and private-users. It appeals
 These users will largely be interested in a free offer though. And while we will keep building out a free offer from the start, we will quickly have to start recommending (and helping) anyone who wants a free option to self-host for now, because we don’t (yet) have VC money to offer free at-scale.
 
 Through various milestones of increasing feature complexity, weird-app will evolve as:
-1. a personalized calling card.
-2. an identity aggregator (and validator of external identities.)
-3. an identity provider
+1. a personalized calling card (Linktree spec)
+2. an identity aggregator (and validator of external identities.) (new spec)
+3. an identity provider (standard web2/3 specs)
 
-### Weird-app stack
+### Web identity aggregator
+
+Weird-app is meant to give netizens back ownership of the data they’ve created and stored on other platforms. As such, Weird will be an increasingly capable aggregator of disparate web identities and their respective content silos -- siloed no more!
+
+We’re gonna start off dev-centric and gradually work our way through all user types from there. Any identity-serving platform with an open API is ultimately up for grabs. Initial prototyping has commenced in [uda-api](https://github.com/rafaelcastrocouto/uda-api) and [node-uda](https://github.com/rafaelcastrocouto/node-uda).
+
+#### 1: Single-source
+Enter GitHub profile, get personal web page.
+Create help-wanted issue for how to do the same with gitlab, codeberg et.al.
+
+#### 2: Curated content
+Handpick what source-content to use from source platform.
+
+#### 3: Feeds
+Add blog feeds (multiple) & twitter/mastodon.
+A new tab will be added. See linksapp-fresh.
+
+#### 4: Multi-source
+Add itch.io, stackoverflow, deviantart. Refine source-curation to facilitate easy combination of multiple sources.
+
+#### 5: Advanced feeds
+Add getpocket/raindrop and pocketcasts/listennotes for ‘what I’m reading / listening to’ feeds.
+
+#### 6: ALL THE SOURCES
+By this point we will have some sense of the best practice for adding additional sources, probably arriving at some sort of standardized plug-in system & docs to facilitate self-serve. First and foremost for devs, but also with an eye towards regular users.
+
+- - -
+
+### Further reading:
+- https://indieweb.org/POSSE
+
+## Weird-app stack
 
 Website generator: SvelteKit
 Desktop app: Tauri
