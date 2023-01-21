@@ -29,7 +29,7 @@ Some of these tools are partially open source already, but by the end of 2023 I'
 
 It'll also require a lot of building, because the open version of the tools I need won't come from the proprietary tools dominating the status quo. Thankfully, a lot of people are already working on the open version of the tools needed for the Community OS stack, so cOS will happily default to these applications.
 
-Building on the terminology of [Digital Streams, Campfires and Gardens](https://tomcritchlow.com/2018/10/10/of-gardens-and-wikis/) and its forebearer and knowledge-management classic [The Garden and the Stream: A Technopastoral](https://hapgood.us/2015/10/17/the-garden-and-the-stream-a-technopastoral/), we will add in the concept of the Digital Experiencing-Self, which *inhabits* the the places and behaviors the Campfire, Garden and Stream represent, by letting an identity experience itself through those outlets.
+Building on the terminology of [Digital Streams, Campfires and Gardens](https://tomcritchlow.com/2018/10/10/of-gardens-and-wikis/) and its forebearer and knowledge-management classic [The Garden and the Stream: A Technopastoral](https://hapgood.us/2015/10/17/the-garden-and-the-stream-a-technopastoral/), we will add in the concept of the Digital Experiencing-Self, which *inhabits* the places and behaviors the Campfire, Garden and Stream represent, by letting an identity experience itself through those outlets.
 
 ## Conversation around the Bonfire 🏕️ 
 
