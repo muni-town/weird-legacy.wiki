@@ -1,4 +1,26 @@
-**Note:** This is a WIP document. I had this lying around for weeks as an unfinished note, so I’d better just publish it incomplete so we can continue it together.
+This year marks the 10 year anniversary of my mother's passing. I spent five of those years in relative isolation, and the other five in union with a soul mate, finding great wisdom and comfort in both solitude as well as companionship. To honor my mother's simple yet timeless teachings of loving kindness, I am determined to make this year mean something.
+
+The past decade has left a profound mark on my identity. At 34yo, I am truly starting to make peace with who and what I am, happily shedding any personal attachments that do not resonate with my higher self. My personhood functions through my relationship to my self and the persons around me. I exist in the world to the extent that my being is experienced by others outside of myself. 
+
+When it's my turn to journey to the other side, like my mother before me, I plan to travel light. Who I was will be defined not by the material possessions or accolades I leave behind, but by the genuine connections I made along the way, which will endure long past my lifetime.
+
+I've grown up in an unprecedented time of connective magic. Unlike my ancestors, in my lifetime I will have known not tens, not hundreds, but *thousands* of people with whom I co-created something of value. Such is the power of the digital age. My deepest connections exist locally, offline. Yet many of those connections were initially mediated through the incredible connective tissue of the internet.
+
+My life as a somewhat *odd person* would have been a profoundly lonely one had it not been for the online spaces where I found The Others; fellow weirdos interested in play-crafts like game development, and obsessed with openness as a means to digital emancipation. To most of the thousands of people I've come across in my two decades as a netizen, the digital expression of my persona is my entire persona. I hope live long enough to engage in a physical handshake or even an embrace with many of my online friends, but I am simultaneously resigned to the fact that a large number of these connections will forever remain purely digital.
+
+Therefore it is all the more important 
+
+Right now I use GitHub as my go-to profile page: https://github.com/erlend-sh – It works quite well, since practically all of my ongoing projects, professional and otherwise, are taking place on GitHub. It still leaves a lot to be desired however.
+
+I’ve done so many projects over the years, and for each and every one of them there’s always someone out there with the interest and capability to help me solve some problem, usually because they've already been solving that problem for their own project. But it’s unnecessarily difficult to find these people, and for them to find me.
+
+I wanna make it much simpler for people on the internet to go ‘I’m interested in working on x/y/z’ and be connected with other people who share that interest, especially among open source practitioners.
+> 
+>> This sounds super cool, I myself have wished for a platform like this. There are numerous community platforms/forums but haven't seen something focused on common interest network. So aside from the links page, there would be say tags we can set on our profiles that gets on the radar of people to discover people looking for that interest or people with similar interest?
+> 
+> Yep, exactly. And there would be a simple directory & search based on people’s public profiles. For my @fishfolks project for instance, I wanna know about people who are into ‘open source’, ‘gamedev’ and ‘rust’. I’ve searched manually in this way on GitHub many times, and connected with dozens of collaborators that way.
+> 
+> I’ll for example see that someone already worked on a 2D pixel platformer game in Rust already, so I just get in touch and say ‘hey, seems like we might have a shared interest! Wanna talk?’. There’s a rather incredible amount of people out there working on the same kind of stuff without ever getting in touch with *the others*.
 
 # Primary Identity Stack
 
