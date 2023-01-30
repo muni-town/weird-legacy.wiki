@@ -57,6 +57,8 @@ Building on the terminology of [Digital Streams, Campfires and Gardens](https://
 
 ![B546B700-07B8-4248-BBB6-41BC8A8CE100](https://user-images.githubusercontent.com/583842/213841574-311d6f17-68bc-47bd-bcd3-d538bb62fbd2.jpeg)
 
+Do note that there are no hard boundaries between these categorizations of tooling. They greatly overlap with one another depending on how they are used and extended by their respective tool-users.
+
 ### Conversation around the Bonfire 🏕️ 
 
 | Status quo | Transition | End-state |
@@ -73,7 +75,7 @@ Building on the terminology of [Digital Streams, Campfires and Gardens](https://
 | GDdocs  |  Notion  |  Subconscious  |
 | GetPocket   | Raindrop.io |  [Teacher-app](https://github.com/commune-org/teacher-pod)(+ActivityPub/Noosphere) |
 
-## Flowing in the Stream 💧 
+## Flowing through the Stream 💧 
 
 | Status quo | Transition | End-state |
 | :---         |     :---:      |          ---: |
