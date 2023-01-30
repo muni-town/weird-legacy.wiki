@@ -45,15 +45,19 @@ and..
 - public, static identity: Linktree/GitHub
 - personal, dynamic identity: Google/GitHub
 
-They’re all somewhat-interchangeable components of an overarching community platform in the making, with identity at the center. Not one single app, but rather the entire stack I want as a community-professional as well as a participant. Identity expressed in community.
+They’re all somewhat-interchangeable components of an overarching community platform in the making, with identity at the center. Not one single app, but rather the entire stack I want as a community-professional as well as a participant. Identity realized in community: Community OS.
 
 Some of these tools are partially open source already, but by the end of 2023 I'd really like *most* of them to be opened up. That'll require some complete migrations on my part, like I recently did with GetPocket (fully proprietary) to Raindrop.io (open source client).
 
 It'll also require a lot of building, because the open version of the tools I need won't come from the closed tools dominating the status quo. Thankfully, a lot of people are already working on the open version of the tools needed for the Community OS stack, so cOS will happily default to these applications.
 
+## Migrations
+
 Building on the terminology of [Digital Streams, Campfires and Gardens](https://tomcritchlow.com/2018/10/10/of-gardens-and-wikis/) and its forebearer and knowledge-management classic [The Garden and the Stream: A Technopastoral](https://hapgood.us/2015/10/17/the-garden-and-the-stream-a-technopastoral/), we will add in the concept of the Digital Experiencing-Self, which *inhabits* the places and behaviors the Campfire, Garden and Stream represent, by letting an identity experience itself through those outlets.
 
-## Conversation around the Bonfire 🏕️ 
+![B546B700-07B8-4248-BBB6-41BC8A8CE100](https://user-images.githubusercontent.com/583842/213841574-311d6f17-68bc-47bd-bcd3-d538bb62fbd2.jpeg)
+
+### Conversation around the Bonfire 🏕️ 
 
 | Status quo | Transition | End-state |
 | :---         |     :---:      |          ---: |
@@ -79,8 +83,6 @@ Building on the terminology of [Digital Streams, Campfires and Gardens](https://
 ## Conversing, Thinking, Flowing self
 
 Adding to this outer layer, we include the inner core: Identity, I.e. the digital-_self_.
-
-![B546B700-07B8-4248-BBB6-41BC8A8CE100](https://user-images.githubusercontent.com/583842/213841574-311d6f17-68bc-47bd-bcd3-d538bb62fbd2.jpeg)
 
 | Status quo | Transition | End-state |
 | :---         |     :---:      |          ---: |
