@@ -71,6 +71,10 @@ Building on the terminology of [Digital Streams, Campfires and Gardens](https://
 
 > **Campfires** - mostly blogging for me, though I know some folks gather around private Slack groups too. My blog functions as a digital campfire (or a series of campfires) that are slower burn but fade relatively quickly over the timeframe of years. Thinking out loud, self referencing and connection forming. This builds muscle, helps me articulate my thinking and is the connective tissue between ideas, people and more. While I’m not a daily blogger I’ve been blogging on and off for 10+ years.
 
+Garden = Contemplative, bottom-up flow.
+Streams = Declarative, linear flow.
+Bonfires = Discursive, omnidirectional flow.
+
 Your identity (ID) *inhabits* the places and behaviors the Campfire, Garden and Stream represent, experiencing itself through those outlets.
 
 ![B546B700-07B8-4248-BBB6-41BC8A8CE100](https://user-images.githubusercontent.com/583842/213841574-311d6f17-68bc-47bd-bcd3-d538bb62fbd2.jpeg)
