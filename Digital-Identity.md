@@ -89,7 +89,7 @@ To my great delight, three new internet protocols are emerging as a communicatio
 
 The missing piece is an identity protocol, but we’re on the verge of figuring that out as well.
 
-Both Matrix and ActivityPub (currently represented chiefly by Mastodon) are adopting the OIDC (OAuth) standard:
+Both Matrix and ActivityPub (currently represented chiefly by Mastodon) are adopting OIDC (OAuth), the Web2 standard for login. 
 
 Matrix’ progress can be tracked at https://areweoidcyet.com/ . Once complete, they will support [logging in with Mastodon](https://matrix-org.github.io/synapse/latest/openid.html#mastodon), among many other options.
 
@@ -99,7 +99,11 @@ On the horizon awaits [OpenID Connect Federation](https://openid.net/specs/openi
 
 Meanwhile, Noosphere is trying a brand new approach to fit its local-first, peer-to-peer paradigm: [UCAN](https://ucan.xyz/) a Web3 login protocol that’s also been adopted by [ATproto](https://blueskyweb.org/blog/10-18-2022-the-at-protocol).
 
-OIDC effectively represents the Web2 standard for login. The requirements for centralized always-online identity and distributed local-first identity are very different, and thus not in opposition but rather complementary.
+The requirements for centralized always-online identity and distributed local-first identity are very different, and thus not in opposition but rather complementary.
+ 
+I don’t want to keep my money in a flimsy USB drive — I’m messy! I like banks in their essence: Hold on to most of my money for me in your super secure (always-online) vault, and let me access it with my (local-first) formal ID.
+
+Both the old and the new have their part to play on [The Path to Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html)
 
 # Emancipatory migrations
 
