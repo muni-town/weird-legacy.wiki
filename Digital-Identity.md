@@ -69,19 +69,32 @@ Building on the terminology of [Digital Streams, Campfires and Gardens](https://
 > 
 > In other words, the Stream replaces topology with serialization. Rather than imagine a timeless world of connection and multiple paths, the Stream presents us with a single, time ordered path with our experience (and only our experience) at the center.
 
+There are no hard boundaries between these categorizations of tooling. They greatly overlap with one another depending on how they are used and extended by their respective tool-users. That is why appreciated Tom’s addition of the *campfire*, which blurs the line between Garden and Stream.
+
 > **Campfires** - mostly blogging for me, though I know some folks gather around private Slack groups too. My blog functions as a digital campfire (or a series of campfires) that are slower burn but fade relatively quickly over the timeframe of years. Thinking out loud, self referencing and connection forming. This builds muscle, helps me articulate my thinking and is the connective tissue between ideas, people and more. While I’m not a daily blogger I’ve been blogging on and off for 10+ years.
 
-Garden = Contemplative, bottom-up flow.
-Streams = Declarative, linear flow.
-Bonfires = Discursive, omnidirectional flow.
+- Garden = Contemplative, bottom-up flow.
+- Streams = Declarative, linear flow.
+- Bonfires = Discursive, omnidirectional flow.
 
-Your identity (ID) *inhabits* the places and behaviors the Campfire, Garden and Stream represent, experiencing itself through those outlets.
+Your identity (ID) *inhabits* the places and behaviors which the Garden, Stream and Campfire represent, simultaneously experiencing and expressing itself through those outlets.
 
 ![B546B700-07B8-4248-BBB6-41BC8A8CE100](https://user-images.githubusercontent.com/583842/213841574-311d6f17-68bc-47bd-bcd3-d538bb62fbd2.jpeg)
 
-Do note that there are no hard boundaries between these categorizations of tooling. They greatly overlap with one another depending on how they are used and extended by their respective tool-users.
+To my great delight, three new internet protocols are emerging as a communications triumvirate of great promise. In order of maturity:
 
-## Migrations
+- Matrix: Bonfire
+- ActivityPub: Stream
+- Noosphere: Garden
+
+The missing piece is an identity protocol, but we’re on the verge of figuring that out as well.
+
+Both Matrix and ActivityPub (currently represented chiefly by Mastodon) are adopting the OIDC (OAuth) standard:
+
+https://areweoidcyet.com/
+
+
+# Emancipation by migration
 
 ### Conversation around the Bonfire 🏕️ 
 
