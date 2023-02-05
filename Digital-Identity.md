@@ -49,7 +49,7 @@ and..
 - public, static identity: Linktree/GitHub
 - personal, dynamic identity: Google/GitHub
 
-They’re all somewhat-interchangeable components of an overarching community platform in the making, with identity at the center. Not one single app, but rather the entire stack I want as a community-professional as well as a participant. Identity realized in community: Community OS.
+They’re all somewhat-interchangeable components of an overarching community platform in the making, with identity at the center. Not one single app, but rather the entire stack I want as a community-professional as well as a regular participant on the interwebs. Identity realized in community: Community OS.
 
 Some of these tools are partially open source already, but by the end of 2023 I'd really like *most* of them to be opened up. That'll require some complete migrations on my part, like I recently did with GetPocket (fully proprietary) to Raindrop.io (open source client).
 
