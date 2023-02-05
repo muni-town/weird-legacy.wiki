@@ -38,7 +38,7 @@ _to sufficiently **express** my identity as a netizen I require.._
 and..
 
 - collective thinking: GDdocs/Notion
-- collective learning: Raindrop, PocketCasts
+- collective learning: Raindrop, PocketCasts, Inoreader
 
 and..
 
@@ -51,17 +51,33 @@ and..
 
 They’re all somewhat-interchangeable components of an overarching community platform in the making, with identity at the center. Not one single app, but rather the entire stack I want as a community-professional as well as a regular participant on the interwebs. Identity realized in community: Community OS.
 
-Some of these tools are partially open source already, but by the end of 2023 I'd really like *most* of them to be opened up. That'll require some complete migrations on my part, like I recently did with GetPocket (fully proprietary) to Raindrop.io (open source client).
+Some of these tools are partially open source already, but by the end of 2023 I'd really like *most* of them to be so. That'll require some complete migrations on my part, like I recently did with GetPocket (fully proprietary) to Raindrop.io (open source client).
 
 It'll also require a lot of building, because the open version of the tools I need won't come from the closed tools dominating the status quo. Thankfully, a lot of people are already working on the open version of the tools needed for the Community OS stack, so cOS will happily default to these applications.
 
-## Migrations
+## Gardens, Streams and Campfires
 
-Building on the terminology of [Digital Streams, Campfires and Gardens](https://tomcritchlow.com/2018/10/10/of-gardens-and-wikis/) and its forebearer and knowledge-management classic [The Garden and the Stream: A Technopastoral](https://hapgood.us/2015/10/17/the-garden-and-the-stream-a-technopastoral/), we will add in the concept of the Digital Experiencing-Self, aka your identity. Your identity (ID) *inhabits* the places and behaviors the Campfire, Garden and Stream represent, experiencing itself through those outlets.
+Building on the terminology of [Digital Streams, Campfires and Gardens](https://tomcritchlow.com/2018/10/10/of-gardens-and-wikis/) and its forebearer and knowledge-management classic [The Garden and the Stream: A Technopastoral](https://hapgood.us/2015/10/17/the-garden-and-the-stream-a-technopastoral/), we will add in the concept of the Digital Experiencing-Self, aka your identity.
+
+> The **Garden** is the web as topology. The web as space. It’s the integrative web, the iterative web, the web as an arrangement and rearrangement of things to one another.
+> 
+> Things in the Garden don’t collapse to a single set of relations or canonical sequence, and that’s part of what we mean when we say “the web as topology” or the “web as space”. Every walk through the garden creates new paths, new meanings, and when we add things to the garden we add them in a way that allows many future, unpredicted relationships
+
+> In the **stream** metaphor you don’t experience the Stream by walking around it and looking at it, or following it to its end. You jump in and let it flow past. You feel the force of it hit you as things float by.
+> 
+> It’s not that you are passive in the Stream. You can be active. But your actions in there — your blog posts, @ mentions, forum comments — exist in a context that is collapsed down to a simple timeline of events that together form a narrative.
+> 
+> In other words, the Stream replaces topology with serialization. Rather than imagine a timeless world of connection and multiple paths, the Stream presents us with a single, time ordered path with our experience (and only our experience) at the center.
+
+> **Campfires** - mostly blogging for me, though I know some folks gather around private Slack groups too. My blog functions as a digital campfire (or a series of campfires) that are slower burn but fade relatively quickly over the timeframe of years. Thinking out loud, self referencing and connection forming. This builds muscle, helps me articulate my thinking and is the connective tissue between ideas, people and more. While I’m not a daily blogger I’ve been blogging on and off for 10+ years.
+
+Your identity (ID) *inhabits* the places and behaviors the Campfire, Garden and Stream represent, experiencing itself through those outlets.
 
 ![B546B700-07B8-4248-BBB6-41BC8A8CE100](https://user-images.githubusercontent.com/583842/213841574-311d6f17-68bc-47bd-bcd3-d538bb62fbd2.jpeg)
 
 Do note that there are no hard boundaries between these categorizations of tooling. They greatly overlap with one another depending on how they are used and extended by their respective tool-users.
+
+## Migrations
 
 ### Conversation around the Bonfire 🏕️ 
 
@@ -106,7 +122,7 @@ matrix
 
 ### Tauri
 
-I predict ALL of the app-archetypes listed above will exist in the form of a Tauri-based app by 2024. And by then, [Tauri Mobile](https://tauri.app/blog/2022/12/09/tauri-mobile-alpha/) will be stable.
+I predict ALL of the app-archetypes listed above will exist in the form of a Tauri-based app by 2024. And by then, [Tauri Mobile](https://tauri.app/blog/2022/12/09/tauri-mobile-alpha/) will be stable (enough).
 
 ### Rust
 
