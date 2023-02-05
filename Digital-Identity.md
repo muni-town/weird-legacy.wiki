@@ -79,7 +79,7 @@ There are no hard boundaries between these categorizations of tooling. They grea
 
 Your identity (ID) *inhabits* the places and behaviors which the Garden, Stream and Campfire represent, simultaneously experiencing and expressing itself through those outlets.
 
-![B546B700-07B8-4248-BBB6-41BC8A8CE100](https://user-images.githubusercontent.com/583842/213841574-311d6f17-68bc-47bd-bcd3-d538bb62fbd2.jpeg)
+<img width="1024" alt="C157D24E-7B0A-4425-B211-9D2E27B672A1" src="https://user-images.githubusercontent.com/583842/216816666-b4851eb6-f3c0-48e5-aabd-26c6fd1dac52.png">
 
 To my great delight, three new internet protocols are emerging as a communications triumvirate of great promise. In order of maturity:
 
