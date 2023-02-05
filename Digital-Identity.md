@@ -91,10 +91,17 @@ The missing piece is an identity protocol, but we’re on the verge of figuring 
 
 Both Matrix and ActivityPub (currently represented chiefly by Mastodon) are adopting the OIDC (OAuth) standard:
 
-https://areweoidcyet.com/
+Matrix’ progress can be tracked at https://areweoidcyet.com/ . Once complete, they will support [logging in with Mastodon](https://matrix-org.github.io/synapse/latest/openid.html#mastodon), among many other options.
 
+Mastodon already supports [OAuth 2](https://docs.joinmastodon.org/spec/oauth/), with ongoing discussion about [improved SSO support](https://github.com/mastodon/mastodon/issues/20672) and [allowing Mastodon to be used as an OpenID provider](https://github.com/mastodon/mastodon/issues/4800).
 
-# Emancipation by migration
+On the horizon awaits [OpenID Connect Federation](https://openid.net/specs/openid-connect-federation-1_0.html).
+
+Meanwhile, Noosphere is trying a brand new approach to fit its local-first, peer-to-peer paradigm: [UCAN](https://ucan.xyz/) a Web3 login protocol that’s also been adopted by [ATproto](https://blueskyweb.org/blog/10-18-2022-the-at-protocol).
+
+OIDC effectively represents the Web2 standard for login. The requirements for centralized always-online identity and distributed local-first identity are very different, and thus not in opposition but rather complementary.
+
+# Emancipatory migrations
 
 ### Conversation around the Bonfire 🏕️ 
 
