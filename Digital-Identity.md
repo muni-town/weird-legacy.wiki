@@ -2,11 +2,11 @@
 
 ## Meaning making
 
-This year marks the 10 year anniversary of my mother's passing. I spent five of those years in relative isolation, and the other five in union with a soul mate, finding great wisdom and comfort in both solitude as well as companionship. To honor my mother's simple yet timeless teachings of loving kindness, I am determined to make this year count. I am hungry for meaning-making, and I sense many others are too.
+This year marks the 10 year anniversary of my mother's passing. I spent five of those years in relative isolation, and the other five in union with a soul mate, finding great wisdom and comfort in solitude as well as companionship. To honor my mother's simple yet timeless teachings of loving kindness, I am determined to make this year count. I am hungry for meaning-making, and I sense many others are too.
 
-The past decade has left a profound mark on my identity. At 34yo, I am truly starting to make peace with who and what I am, happily shedding any personal attachments that do not resonate with my higher self.
+The past decade has left a profound mark on my identity. At 34yo, I am truly starting to make peace with who and what I am, happily shedding any personal attachments that do not resonate with my most fundamental self.
 
-My personhood is expressed through my relationship to my self and the persons around me. I exist in the world to the extent that my being is experienced by others outside of myself. It’s relationships all the way down; [links](https://subconscious.substack.com/p/all-you-need-is-links). 
+My personhood is expressed through my relationship to myself and the persons around me. I exist in the world to the extent that my being is experienced by others outside of myself. It’s relationships all the way down; [links](https://subconscious.substack.com/p/all-you-need-is-links). 
 
 When it's my turn to journey to the other side, like my mother before me, I plan to travel light. Who I was will be defined not by the accumulated material possessions or accolades I leave behind, but by the genuine connections I made along the way, which will endure long past my lifetime.
 
@@ -83,9 +83,9 @@ Your identity (ID) *inhabits* the places and behaviors which the Garden, Stream 
 
 To my great delight, three new internet protocols are emerging as a communications triumvirate of great promise. In order of maturity:
 
-- Matrix: Bonfire
-- ActivityPub: Stream
-- Noosphere: Garden
+- Bonfire: [Matrix](https://matrix.org/)
+- Stream: [ActivityPub](https://activitypub.rocks/)
+- Garden: [Noosphere](https://github.com/subconsciousnetwork/noosphere)
 
 The missing piece is an identity protocol, but we’re on the verge of figuring that out as well.
 
@@ -101,11 +101,15 @@ Meanwhile, Noosphere is trying a brand new approach to fit its local-first, peer
 
 The requirements for centralized always-online identity and distributed local-first identity are very different, and thus not in opposition but rather complementary.
  
-I don’t want to keep my money in a flimsy USB drive — I’m messy! I like banks in their essence: Hold on to most of my money for me in your super secure (always-online) vault, and let me access it with my (local-first) formal ID.
+I don’t want to keep my money in a flimsy USB drive — I’m messy! I like banks in their essence: Hold on to most of my money for me in your super secure (always-online) vault, and let me access it with my (local-first) formal ID. 
 
 Both the old and the new have their part to play on [The Path to Self-Sovereign Identity](http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html)
 
 # Emancipatory migrations
+
+I've been feeling a growing sense of anxiety related to account lockout lately. Horror stories about people getting locked out of their Google/Discord/GitHub accounts without due process and any form of appeal weighs heavy on my mind. While this type of event is [extremely unlikely](https://www.jefftk.com/p/how-likely-is-losing-a-google-account), the chance of it happening the way it does (expulsion without data export) ought to be exactly 0. And as someone who is explicitly working on alternatives to the dominant platforms, that does add a multiple to my chances of suffering a lockout, however small they may be.
+
+Here's the migration plan for 2023 and beyond.
 
 ### Conversation around the Bonfire 🏕️ 
 
@@ -120,8 +124,9 @@ Both the old and the new have their part to play on [The Path to Self-Sovereign 
 
 | Status quo | Transition | End-state |
 | :---         |     :---:      |          ---: |
-| GDdocs  |  Notion  |  Subconscious  |
-| GetPocket   | Raindrop.io |  [Teacher-app](https://github.com/commune-org/teacher-pod)(+ActivityPub/Noosphere) |
+| GDdocs  |  Notion (Markdown) |  Subconscious  |
+| GetPocket   | Raindrop.io |  [Omnivore](https://omnivore.app/) |
+| PocketCasts   | [PocketCasts open source](https://blog.pocketcasts.com/2022/10/19/pocket-casts-mobile-apps-are-now-open-source/) |  [Teacher-app](https://github.com/commune-org/teacher-pod)(+ActivityPub/Noosphere) |
 
 ## Flowing through the Stream 💧 
 
